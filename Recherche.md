@@ -50,3 +50,4 @@
 * [OpenStreetMap Surface Tag](https://wiki.openstreetmap.org/wiki/Key:surface)
 * [OpenStreetMap Smoothness Tag](https://wiki.openstreetmap.org/wiki/DE:Key:smoothness)
 * [OpenStreetMap Smoothness Klassifizierungs Hilfestellung](https://wiki.openstreetmap.org/wiki/Berlin/Verkehrswende/smoothness)
+* [OpenStreetMap Features -Wiki](https://wiki.openstreetmap.org/wiki/DE:Map_Features)
