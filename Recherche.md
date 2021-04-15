@@ -26,7 +26,11 @@
   * OSMPythonTools: https://wiki.openstreetmap.org/wiki/OSMPythonTools
   * requests oder overpy oder auch einfach aus der Command line: https://towardsdatascience.com/loading-data-from-openstreetmap-with-python-and-the-overpass-api-513882a27fd0
   * curl: https://towardsdatascience.com/loading-data-from-openstreetmap-with-python-and-the-overpass-api-513882a27fd0
-  * osmnx: https://automating-gis-processes.github.io/2017/lessons/L7/retrieve-osm-data.html
+  * osmnx: https://automating-gis-processes.github.io/2017/lessons/L7/retrieve-osm-data.html (vielleicht nicht flexibel genug, so der erste Eindruck)
+
+## Mapillary
+
+* https://blog.mapillary.com/update/2020/02/06/mapillary-data-in-jupyter.html
 
 # Geodaten
 
