@@ -38,6 +38,9 @@
 * https://blog.mapillary.com/update/2020/02/06/mapillary-data-in-jupyter.html
 
 # Geodaten
+* [Geofabrik](https://download.geofabrik.de/europe/germany/baden-wuerttemberg.html)
+* [Map dataset](https://www.naturalearthdata.com/)
+
 
 ## Mapillary
 
