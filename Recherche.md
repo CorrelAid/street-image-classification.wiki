@@ -7,11 +7,14 @@
 * [Road Surface Classification with Images Captured From Low-cost Cameras — Road Traversing Knowledge (RTK) Dataset](https://towardsdatascience.com/road-surface-classification-150f9874faef)
   * Unterschiedliche Modelle für die Surface Quality basierend auf unterschiedlichen Straßenbelägen (asphalt, paved, unpaved)
   * Definition einer "Region of Interest" (ROI) --> z.B. nur Straßenausschnitt als relevanter Teil eines Bildes
+  * Kompletter Code und Daten verfügbar
   * https://github.com/thiagortk/Road-Surface-Classification
     * Implementierung in Tensorflow
 * [Road surface detection and differentiation considering surface damages](https://towardsdatascience.com/road-surface-semantic-segmentation-4d65b045245)
   * [https://link.springer.com/article/10.1007/s10514-020-09964-3](https://link.springer.com/article/10.1007/s10514-020-09964-3)
   * Implementierung mit Fastai: https://github.com/thiagortk/Road-surface-detection-and-differentiation-considering-surface-damages
+* https://developers.arcgis.com/python/sample-notebooks/automate-road-surface-investigation-using-deep-learning/
+ * Notebook zum Thema "Crack detection", also Risse im Asphalt erkennen
 
 # Geodaten
 
