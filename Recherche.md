@@ -17,7 +17,7 @@
   * Notebook zum Thema "Crack detection", also Risse im Asphalt erkennen
 * Paper: [Assessment of Deep Convolutional Neural Networks for Road Surface Classification](https://ieeexplore.ieee.org/abstract/document/8569396/)
   * Klassifizieren _asphalt, dirt, grass, wet asphalt, cobblestone, snow_ mittels ResNet50 und InceptionV3
-  * ganzen Bild klassifizieren führt zu Overfitting, nur ROI betrachten ist besser für die Performance
+  * ganzes Bild klassifizieren führt zu Overfitting, nur ROI betrachten ist besser für die Performance
   * Datensatz zusammengefügt aus 6 bestehenden Datensätzen und Google Bildsuche
   * Genauigkeit: >88%
 
