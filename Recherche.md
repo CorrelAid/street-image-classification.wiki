@@ -54,3 +54,24 @@
 * [OpenStreetMap Smoothness Tag](https://wiki.openstreetmap.org/wiki/DE:Key:smoothness)
 * [OpenStreetMap Smoothness Klassifizierungs Hilfestellung](https://wiki.openstreetmap.org/wiki/Berlin/Verkehrswende/smoothness)
 * [OpenStreetMap Features -Wiki](https://wiki.openstreetmap.org/wiki/DE:Map_Features)
+
+
+# Cloud Computing / Storage
+
+## Google Colab
+
+* https://colab.research.google.com/notebooks/intro.ipynb
+* Notebooks aus GitLab clonen, die könnnen dann max. 12h auf "Google Cloud" rechnen
+* für tensorflow ist GPU & TPU Kapa verfügbar (wie viel ist unklar und schwankt nach Tageszeit)
+* mir kam es beim austesten jetzt SEHR langsam vor
+* Problem: wie kriegt man Daten rein & raus
+  * eigentlich nur über Google Drive und gerade "Zugriff auf sehr viele Dateien in kurzer Zeit" sind wohl ein Problem (man kann die Daten aber vom Drive in die VM kopieren - aber das dauert natürlich auch)
+  * Zum Speichern des Modells im Drive kann man diese Anleitung benutzen: https://medium.com/@ml_kid/how-to-save-our-model-to-google-drive-and-reuse-it-2c1028058cb2
+  
+
+
+## Azure
+
+* Azure ML: Azure ML studio für ML experimenting (+ experiment tracking)
+* Kosten für Compute Ressourcen in Azure ML: gestaffelt nach CPU/GPU, je nach Kernen, RAM etc. Günstige GPU ca. 3$/h
+* Azure Storage für Datenspeicherung gibt es auch, das sollte deutlich günstiger sein
