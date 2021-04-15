@@ -16,6 +16,18 @@
 * https://developers.arcgis.com/python/sample-notebooks/automate-road-surface-investigation-using-deep-learning/
   * Notebook zum Thema "Crack detection", also Risse im Asphalt erkennen
 
+# Daten laden
+
+## Open Street Map 
+
+* Overpass API: für Datennutzung (read-only), bis zu 10 Mio. Elemente pro Minute, Datenselektion nach Ort, Object type, *tag properties*, proxomity, ...
+* Sollten wir Probleme haben, die Queries richtig zu definieren, kann vielleicht das [Overpass Turbo Tool](https://wiki.openstreetmap.org/wiki/Overpass_turbo#Running_queries) hilfreich sein -- ein Web Tool, das mit dem man Overpass Queries ausführen kann
+* Es gibt verschiedene Wege, um die Overpass API aufzurufen:
+  * OSMPythonTools: https://wiki.openstreetmap.org/wiki/OSMPythonTools
+  * requests oder overpy oder auch einfach aus der Command line: https://towardsdatascience.com/loading-data-from-openstreetmap-with-python-and-the-overpass-api-513882a27fd0
+  * curl: https://towardsdatascience.com/loading-data-from-openstreetmap-with-python-and-the-overpass-api-513882a27fd0
+  * osmnx: https://automating-gis-processes.github.io/2017/lessons/L7/retrieve-osm-data.html
+
 # Geodaten
 
 ## Mapillary
