@@ -76,3 +76,7 @@
 * Azure ML: Azure ML studio für ML experimenting (+ experiment tracking)
 * Kosten für Compute Ressourcen in Azure ML: gestaffelt nach CPU/GPU, je nach Kernen, RAM etc. Günstige GPU ca. 3$/h
 * Azure Storage für Datenspeicherung gibt es auch, das sollte deutlich günstiger sein
+
+
+# Interessante Python-Pakete
+* https://geopandas.org/index.html
