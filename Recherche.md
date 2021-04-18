@@ -47,6 +47,7 @@
 * [Mapillary Object Detection](https://help.mapillary.com/hc/en-us/articles/115000967191-Object-detections)
 * [Mapillary API](https://www.mapillary.com/developer/api-documentation/#images)
 * [Mapillary Research Dataset](https://www.mapillary.com/dataset/vistas?pKey=aFWuj_m4nGoq3-tDz5KAqQ&lat=23.772647702173813&lng=7.141788916646419&z=1.677238704374886) 
+[How to Use Mapillary Data in Jupyter Notebooks ](https://blog.mapillary.com/update/2020/02/06/mapillary-data-in-jupyter.html)
 
 ## Open Street Map
 
