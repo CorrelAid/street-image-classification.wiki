@@ -42,6 +42,7 @@
 ## Open Street Map
 
 * Pyrosm package: https://pyrosm.readthedocs.io/en/latest/
+* Für kleinere Ausschnitte (2km) besser osmnx, weil man hier besser angeben kann, welchen Punkt man möchte: https://github.com/gboeing/osmnx
 
 # Geodaten
 * [Geofabrik](https://download.geofabrik.de/europe/germany/baden-wuerttemberg.html)
